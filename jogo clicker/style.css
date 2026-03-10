@@ -1,0 +1,42 @@
+#coin{
+    /* Definindo o tamanho da moeda*/
+    margin-top: 3%;
+    width: 35%;
+    height: auto;
+    margin-left: 33%;
+    /* Definir o cursor que aponta quando deixa o mouse por cima da moeda */
+    cursor: pointer;
+}
+body{
+    /*Cor de fundo */
+    background-color: #F2F0EF;
+}
+h2{
+    /* Centralização do texto*/
+    text-align: center;
+}
+h3{
+    text-align: center;
+    }
+.animar{
+    /*Definir animação */
+    animation: pulo 0.2s;
+}
+
+@keyframes pulo{
+    /*Keyframes para aumentar o tamanho da moeda para animação que será invocada no js */
+    0%{transform: scale(1);}
+    50%{transform: scale(1.2);}
+    100%{transform: scale(1);}
+}
+
+#menu{
+    /* Definir local fixo do menu na parte direita da tela central*/
+    position: fixed;
+    right: 0;
+    top: 50%;
+    /* Move o elemento verticalmente para não atrapalhar os outros elementos da tela */
+    transform: translateY(-50%);
+    width: 100px;
+    cursor: pointer;
+}
